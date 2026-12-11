@@ -1,0 +1,11 @@
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Dataset
+data/raw/*
+data/processed/*
+
+# Jupyter
+.ipynb_checkpoints/
